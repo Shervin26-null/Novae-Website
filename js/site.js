@@ -191,7 +191,7 @@
   }
   function showSystem() {
     print('✦  Novae Linux 0.1  ·  x86_64', 'prompt');
-    print('Kernel   7.3.11-novae-1\nDesktop  KDE Plasma\nTheme    ' +
+    print('Kernel   7.4.0-novae-1\nDesktop  KDE Plasma\nTheme    ' +
       (preview.dataset.theme === 'dark' ? 'NovaeDark' : 'NovaeLight') + '\nShell    fish');
     print('Type help to explore this demo.');
   }
@@ -219,7 +219,7 @@
       case 'help': print('fastfetch · whoami · uname -r · ls · pwd\nnovae-theme light · novae-theme dark\nclear · exit'); break;
       case 'fastfetch': showSystem(); break;
       case 'whoami': print('novae'); break;
-      case 'uname -r': print('7.3.11-novae-1'); break;
+      case 'uname -r': print('7.4.0-novae-1'); break;
       case 'pwd': print('/home/novae'); break;
       case 'ls': print('Desktop  Documents  Downloads  Music  Pictures  Videos'); break;
       case 'novae-theme dark': case 'novae-theme light':
