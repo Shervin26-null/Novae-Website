@@ -533,3 +533,26 @@ progress { width: 100%; height: 10px; margin-top: 14px; accent-color: var(--purp
   .hero-inner { padding-top: 85px }
   html { scroll-padding-top: 116px }
 }
+
+
+/* Multi-desktop and Novae application overview */
+.desktop-suite, .app-suite { padding-block: var(--section); }
+.section-heading { max-width: 760px; }
+.section-intro { color: var(--muted); font-size: clamp(16px,1.2vw,19px); line-height: 1.7; margin-top: 18px; }
+.desktop-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 16px; margin-top: 38px; }
+.desktop-card { position: relative; min-height: 190px; padding: 27px; border: 1px solid var(--line); border-radius: 18px; background: linear-gradient(145deg,#171426,#0d0c17); }
+.desktop-index { color: var(--purple); font: 12px "DM Mono",monospace; letter-spacing: .12em; }
+.desktop-card h3 { margin-top: 19px; font-size: clamp(20px,1.7vw,25px); }
+.desktop-card p, .app-card p { color: var(--muted); line-height: 1.65; margin-top: 9px; }
+.desktop-tag { display: inline-flex; margin-top: 15px; padding: 5px 9px; border: 1px solid #a77aff55; border-radius: 99px; color: #c9adff; font-size: 12px; }
+.desktop-footnote { margin-top: 18px; padding: 19px 22px; border-left: 2px solid var(--accent); background: #8d5be00c; color: var(--soft); line-height: 1.65; }
+.desktop-footnote strong { color: var(--text); margin-right: 7px; }
+.app-suite { border-top: 1px solid var(--line); }
+.app-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 16px; margin-top: 38px; }
+.app-card { display: flex; align-items: flex-start; gap: 17px; padding: 25px; border: 1px solid var(--line); border-radius: 18px; background: linear-gradient(145deg,#171426,#0d0c17); }
+.app-card h3 { font-size: 20px; }
+.app-symbol { flex: 0 0 48px; width: 48px; height: 48px; display: grid; place-items: center; border: 1px solid #b78bff66; border-radius: 14px; color: #d3baff; background: linear-gradient(145deg,#58318d,#211638); font-weight: 700; font-size: 23px; }
+.app-symbol .icon { width: 23px; height: 23px; }
+.apps-note { color: var(--muted); margin-top: 18px; font-size: 14px; }
+@media (max-width: 875px) { .desktop-grid, .app-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media (max-width: 560px) { .desktop-grid, .app-grid { grid-template-columns: 1fr; } .desktop-card { min-height: 0; } }

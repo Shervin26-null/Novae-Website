@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#07070e">
-  <title>Novae Linux — A rolling KDE Plasma desktop</title>
-  <meta name="description" content="Explore Novae Linux, a rolling x86-64 distribution with KDE Plasma, the linux-novae kernel and offline installation. Download the live ISO and check its SHA-256 digest.">
+  <title>Novae Linux — Six desktops, one Novae experience</title>
+  <meta name="description" content="Explore Novae Linux: a KDE live ISO with six installable desktops, Novae theming and utilities, and the linux-novae kernel. Download the ISO and verify it.">
   <link rel="canonical" href="https://shervin26-null.github.io/Novae-Website/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Novae Linux">
@@ -102,7 +102,7 @@
         <div class="hero-text">
           <a class="version" href="#download"><span class="beacon"></span><span data-version>v0.1.26</span><i></i><span data-channel>Pre-release</span><svg class="icon" aria-hidden="true"><use href="#i-ChevronRight"/></svg></a>
           <h1 id="product-name">Novae <span>Linux</span></h1>
-          <p>A rolling Linux distribution with KDE Plasma, a custom kernel, and an offline installer.</p>
+          <p>A rolling Linux distribution with a KDE Plasma live session, six desktop choices, Novae utilities and a custom kernel.</p>
           <div class="hero-actions">
             <a class="btn primary" href="#download"><svg class="icon" aria-hidden="true"><use href="#i-Download"/></svg> Download ISO</a>
             <a class="btn secondary" href="#features"><svg class="icon" aria-hidden="true"><use href="#i-Monitor"/></svg> Explore desktop</a>
@@ -116,10 +116,10 @@
     </section>
     <div class="spec-band">
       <dl class="wrap specs">
-        <div><dt><svg class="icon" aria-hidden="true"><use href="#i-PanelsTopLeft"/></svg>KDE Plasma</dt><dd>Desktop environment</dd></div>
+        <div><dt><svg class="icon" aria-hidden="true"><use href="#i-PanelsTopLeft"/></svg>6 desktops</dt><dd>Choose at install time</dd></div>
         <div><dt><svg class="icon" aria-hidden="true"><use href="#i-Cpu"/></svg>linux-novae</dt><dd>Custom kernel</dd></div>
         <div><dt><svg class="icon" aria-hidden="true"><use href="#i-RefreshCw"/></svg>Rolling release</dt><dd>Update model</dd></div>
-        <div><dt><svg class="icon" aria-hidden="true"><use href="#i-HardDriveDownload"/></svg>Calamares</dt><dd>Offline installer</dd></div>
+        <div><dt><svg class="icon" aria-hidden="true"><use href="#i-HardDriveDownload"/></svg>Calamares</dt><dd>Network-assisted choices</dd></div>
       </dl>
     </div>
 
@@ -204,9 +204,36 @@
       <article class="feature layers">
         <div class="graphic" aria-hidden="true"><div class="stack"><i></i><i></i><i><svg class="icon" aria-hidden="true"><use href="#i-Layers3"/></svg></i></div></div>
         <h3>From USB to disk</h3>
-        <p>Boot into Plasma and try your hardware. Calamares installs the desktop from the same image, even with Wi-Fi turned off.</p>
+        <p>Boot into KDE Plasma and try your hardware. During installation, choose another desktop and let the installer download its packages. An internet connection is needed for those additional desktop packages.</p>
         <a class="text-link" href="#installation">Installation guide <svg class="icon" aria-hidden="true"><use href="#i-ArrowDown"/></svg></a>
       </article>
+    </section>
+
+    <section class="wrap section desktop-suite" id="desktops" aria-labelledby="desktops-title">
+      <div class="section-heading">
+        <div><div class="kicker"><svg class="icon" aria-hidden="true"><use href="#i-Layers3"/></svg> Your desktop, your choice</div>
+        <h2 id="desktops-title">Six ways to make it <span>Novae.</span></h2>
+        <p class="section-intro">The live USB boots into KDE Plasma. In Calamares, choose the desktop you want on your installed system. Alternative desktops are downloaded during installation instead of being bundled into every ISO.</p></div>
+      </div>
+      <div class="desktop-grid">
+        <article class="desktop-card"><span class="desktop-index">01</span><h3>KDE Plasma</h3><p>The featured live desktop and a full installation choice, with Novae's Plasma styling.</p><span class="desktop-tag">Live ISO default</span></article>
+        <article class="desktop-card"><span class="desktop-index">02</span><h3>GNOME</h3><p>A focused GNOME experience with Novae GTK styling, wallpapers and dark/light appearance.</p></article>
+        <article class="desktop-card"><span class="desktop-index">03</span><h3>COSMIC</h3><p>A customizable COSMIC desktop with Novae colors, wallpapers and appearance configuration.</p></article>
+        <article class="desktop-card"><span class="desktop-index">04</span><h3>Xfce</h3><p>A lightweight, traditional desktop with Novae visual styling and wallpapers.</p></article>
+        <article class="desktop-card"><span class="desktop-index">05</span><h3>Openbox</h3><p>A minimal window-manager setup with Novae configuration and a practical desktop session.</p></article>
+        <article class="desktop-card"><span class="desktop-index">06</span><h3>Sway</h3><p>A keyboard-driven Wayland session with Novae configuration, colors and wallpapers.</p></article>
+      </div>
+      <div class="desktop-footnote"><strong>One login experience.</strong> SDDM remains Novae's display manager. Choose NovaeDark or NovaeLight where supported, with matching wallpapers and desktop-specific configuration.</div>
+    </section>
+
+    <section class="wrap section app-suite" id="novae-apps" aria-labelledby="apps-title">
+      <div class="section-heading"><div><div class="kicker"><svg class="icon" aria-hidden="true"><use href="#i-Spark"/></svg> Made for Novae</div><h2 id="apps-title">The tools that make it <span>yours.</span></h2><p class="section-intro">Novae's own utilities are designed to work across the supported desktop sessions, rather than assuming KDE Plasma is running.</p></div></div>
+      <div class="app-grid">
+        <article class="app-card"><div class="app-symbol">N</div><div><h3>Novae Welcome</h3><p>Your first-stop hub for getting started, useful system information and update guidance.</p></div></article>
+        <article class="app-card"><div class="app-symbol"><svg class="icon" aria-hidden="true"><use href="#i-Cpu"/></svg></div><div><h3>Novae Drivers</h3><p>A Novae utility for discovering and managing hardware driver support.</p></div></article>
+        <article class="app-card"><div class="app-symbol"><svg class="icon" aria-hidden="true"><use href="#i-SquareTerminal"/></svg></div><div><h3>Novae DevTools</h3><p>Developer-focused tools and workflows, with Novae styling across desktop environments.</p></div></article>
+      </div>
+      <p class="apps-note">These are Novae applications; desktop integration and appearance adapt to the selected session.</p>
     </section>
 
     <section id="download" class="download section" aria-labelledby="download-title">
@@ -283,7 +310,7 @@
       </div>
       <div class="answers">
         <details><summary>What is Novae Linux? <svg class="icon" aria-hidden="true"><use href="#i-Plus"/></svg></summary>
-          <p>Novae is a rolling Linux distribution for x86-64 PCs. It combines KDE Plasma, the linux-novae kernel, a live desktop and a graphical installer. It uses Arch Linux packages and pacman, alongside Novae’s own packages.</p>
+          <p>Novae is a rolling Linux distribution for x86-64 PCs. The live ISO starts in KDE Plasma; the installer also offers GNOME, COSMIC, Xfce, Openbox and Sway as download-on-install choices. Novae branding, wallpapers and dark/light appearance bring a consistent identity across desktops. SDDM remains the greeter. Novae utilities include Welcome, Drivers and DevTools. Novae uses Arch Linux packages and pacman alongside its own packages.</p>
         </details>
         <details><summary>Can I try it without installing? <svg class="icon" aria-hidden="true"><use href="#i-Plus"/></svg></summary>
           <p>Yes. Start the live session from a bootable USB or virtual machine. You can try Plasma before opening the installer. Changes in the live session are temporary. Avoid writing to mounted disks if you want to leave them untouched.</p>
@@ -295,7 +322,7 @@
           <p><span class="with-js"><button class="inline" id="faq-check">Verify in your browser</button> before extraction. </span> On Linux, save <code>SHA256SUMS</code> in the same folder and run <code>sha256sum -c SHA256SUMS</code>. If a file fails the check, download it again before continuing.</p>
         </details>
         <details><summary>Do I need internet during installation? <svg class="icon" aria-hidden="true"><use href="#i-Plus"/></svg></summary>
-          <p>No. Calamares installs from the read-only system image included on the boot media. Leave the USB connected or the ISO mounted until installation finishes. Go online for updates and additional packages.</p>
+          <p>KDE is included in the live image. If you choose GNOME, COSMIC, Xfce, Openbox or Sway, the installer downloads that desktop and its packages, so an internet connection is required. Keep the USB connected or the ISO mounted until installation finishes.</p>
         </details>
         <details><summary>What does rolling release mean? <svg class="icon" aria-hidden="true"><use href="#i-Plus"/></svg></summary>
           <p>System packages receive updates over time. You can update installed packages with <code>sudo pacman -Syu</code>. The custom kernel and other Novae packages ship with the image. Check the <a href="https://github.com/Shervin26-null/Novae-Linux/releases">release notes</a> for project-specific updates.</p>
@@ -312,7 +339,7 @@
       <div class="footer-top">
         <div><a href="#overview" class="brand"><img src="assets/novae.png" alt="" width="48" height="48">Novae Linux</a><p>Dream. Build. Explore.</p></div>
         <div class="footer-links">
-          <a href="#features">Features</a><a href="#download">Download</a><a href="#installation">Installation</a><a href="#faq">FAQ</a>
+          <a href="#features">Features</a><a href="#desktops">Desktops</a><a href="#novae-apps">Novae apps</a><a href="#download">Download</a><a href="#installation">Installation</a><a href="#faq">FAQ</a>
         </div>
         <div class="footer-links">
           <a href="https://github.com/Shervin26-null/Novae-Linux">Source code <svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></a>

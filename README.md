@@ -4,7 +4,7 @@
 
 ![Orbit, a violet planet rising over a mountain lake](assets/orbit.webp)
 
-The Novae Linux project site helps visitors explore the desktop, download a bootable image, check its integrity and choose between a USB drive and a virtual machine.
+The Novae Linux project site introduces the KDE live environment and six desktop installation choices, showcases Novae utilities, and helps visitors download and verify a bootable image.
 
 ## Publish on GitHub Pages
 
@@ -19,7 +19,9 @@ If the account, site path or host changes, adjust the canonical and social links
 
 ## What visitors can do
 
-- Switch the interactive desktop between NovaeDark and NovaeLight. Try the file manager, settings, terminal and GRUB views. The browser demo uses a small command list. It never runs shell commands on the visitor’s computer.
+- Explore the KDE Plasma live desktop preview and switch between NovaeDark and NovaeLight. Try the file manager, settings, terminal and GRUB views. The browser demo uses a small command list and never runs shell commands on the visitor’s computer.
+- Read about the six desktop choices: KDE Plasma, GNOME, COSMIC, Xfce, Openbox and Sway. KDE Plasma is the live ISO default; alternative desktop packages are downloaded during installation.
+- Discover Novae Welcome, Novae Drivers and Novae DevTools, plus Novae theming, wallpapers and SDDM integration.
 - View both wallpapers with the arrow keys, gallery buttons or a horizontal swipe. The **Save wallpaper** button uses the full-size file.
 - Download one ZIP or all pieces of a split archive. The guide covers extraction, USB imaging, virtual disks, live credentials and offline installation.
 - Verify every downloaded part locally. SHA-256 runs in a dedicated worker with a bounded read buffer. Files stay on the device. Visitors can also use the published `SHA256SUMS` with the Linux command shown on the page.
@@ -62,7 +64,7 @@ node --test tests/*.cjs
 LARGE_TESTS=1 node --test tests/*.cjs
 ```
 
-Before publishing changes, check the menu on a phone, the light and dark previews, the gallery, both installation methods and the FAQ. Try a correct download and a modified file. Use the actual release notes when checking a new version.
+Before publishing changes, check the menu on a phone, the light and dark previews, the desktop-choice and app sections, the gallery, both installation methods and the FAQ. Try a correct download and a modified file. Use the actual release notes when checking a new version.
 
 ## Artwork and dependencies
 
