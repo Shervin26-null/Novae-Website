@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07070e">
+  <title>Novae Linux — A rolling KDE Plasma desktop</title>
+  <meta name="description" content="Explore Novae Linux, a rolling x86-64 distribution with KDE Plasma, the linux-novae kernel and offline installation. Download the live ISO and check its SHA-256 digest.">
+  <link rel="canonical" href="https://shervin26-null.github.io/Novae-Website/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Novae Linux">
+  <meta property="og:title" content="Novae Linux — Dream. Build. Explore.">
+  <meta property="og:description" content="Take a tour of the desktop, download the live ISO and try Novae on your own hardware.">
+  <meta property="og:url" content="https://shervin26-null.github.io/Novae-Website/">
+  <meta property="og:image" content="https://shervin26-null.github.io/Novae-Website/assets/orbit.png">
+  <meta property="og:image:alt" content="A violet planet rising over mountains on Novae Linux">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/novae.png">
+  <link rel="preload" href="assets/fonts/Manrope_700Bold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/orbit.webp" as="image">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="js/site.js"></script>
+  <script defer src="js/release-data.js"></script>
+  <script defer src="js/releases.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute"><defs>
+    <symbol id="i-Spark" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 0C13.7 8.6 15.4 10.3 24 12c-8.6 1.7-10.3 3.4-12 12C10.3 15.4 8.6 13.7 0 12 8.6 10.3 10.3 8.6 12 0Z"/></symbol>
+    <symbol id="i-GitHub" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .7a11.55 11.55 0 0 0-3.65 22.5c.58.1.79-.25.79-.56l-.02-2.16c-3.21.7-3.89-1.36-3.89-1.36-.52-1.34-1.28-1.69-1.28-1.69-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.71 1.25 3.37.95.1-.74.4-1.25.73-1.54-2.56-.29-5.26-1.28-5.26-5.71 0-1.26.45-2.3 1.19-3.11-.12-.29-.51-1.47.11-3.06 0 0 .97-.31 3.18 1.19a10.94 10.94 0 0 1 5.78 0c2.21-1.5 3.18-1.19 3.18-1.19.62 1.59.23 2.77.11 3.06.74.81 1.19 1.85 1.19 3.11 0 4.44-2.7 5.41-5.28 5.7.42.36.79 1.07.79 2.16l-.01 3.17c0 .31.21.67.8.56A11.55 11.55 0 0 0 12 .7Z"/></symbol>
+    <symbol id="i-ArrowUpRight" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
+    <symbol id="i-Download" viewBox="0 0 24 24"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></symbol>
+    <symbol id="i-Menu" viewBox="0 0 24 24"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></symbol>
+    <symbol id="i-X" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+    <symbol id="i-ChevronRight" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+    <symbol id="i-Monitor" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></symbol>
+    <symbol id="i-Mouse" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="7"/><path d="M12 6v4"/></symbol>
+    <symbol id="i-Scan" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/></symbol>
+    <symbol id="i-PanelsTopLeft" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></symbol>
+    <symbol id="i-Cpu" viewBox="0 0 24 24"><path d="M12 20v2"/><path d="M12 2v2"/><path d="M17 20v2"/><path d="M17 2v2"/><path d="M2 12h2"/><path d="M2 17h2"/><path d="M2 7h2"/><path d="M20 12h2"/><path d="M20 17h2"/><path d="M20 7h2"/><path d="M7 20v2"/><path d="M7 2v2"/><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="8" y="8" width="8" height="8" rx="1"/></symbol>
+    <symbol id="i-RefreshCw" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></symbol>
+    <symbol id="i-HardDriveDownload" viewBox="0 0 24 24"><path d="M12 2v8"/><path d="m16 6-4 4-4-4"/><rect width="20" height="8" x="2" y="14" rx="2"/><path d="M6 18h.01"/><path d="M10 18h.01"/></symbol>
+    <symbol id="i-SquareTerminal" viewBox="0 0 24 24"><path d="m7 11 2-2-2-2"/><path d="M11 13h4"/><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/></symbol>
+    <symbol id="i-Power" viewBox="0 0 24 24"><path d="M12 2v10"/><path d="M18.4 6.6a9 9 0 1 1-12.77.04"/></symbol>
+    <symbol id="i-FolderClosed" viewBox="0 0 24 24"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/><path d="M2 10h20"/></symbol>
+    <symbol id="i-Settings" viewBox="0 0 24 24"><path d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-ChevronUp" viewBox="0 0 24 24"><path d="m18 15-6-6-6 6"/></symbol>
+    <symbol id="i-Volume2" viewBox="0 0 24 24"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><path d="M16 9a5 5 0 0 1 0 6"/><path d="M19.364 18.364a9 9 0 0 0 0-12.728"/></symbol>
+    <symbol id="i-Wifi" viewBox="0 0 24 24"><path d="M12 20h.01"/><path d="M2 8.82a15 15 0 0 1 20 0"/><path d="M5 12.859a10 10 0 0 1 14 0"/><path d="M8.5 16.429a5 5 0 0 1 7 0"/></symbol>
+    <symbol id="i-BatteryFull" viewBox="0 0 24 24"><path d="M10 10v4"/><path d="M14 10v4"/><path d="M22 14v-4"/><path d="M6 10v4"/><rect x="2" y="6" width="16" height="12" rx="2"/></symbol>
+    <symbol id="i-Folder" viewBox="0 0 24 24"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></symbol>
+    <symbol id="i-Moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></symbol>
+    <symbol id="i-Sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></symbol>
+    <symbol id="i-Maximize2" viewBox="0 0 24 24"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></symbol>
+    <symbol id="i-Layers3" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></symbol>
+    <symbol id="i-ArrowDown" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></symbol>
+    <symbol id="i-ShieldCheck" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-FileDown" viewBox="0 0 24 24"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M12 18v-6"/><path d="m9 15 3 3 3-3"/></symbol>
+    <symbol id="i-Usb" viewBox="0 0 24 24"><circle cx="10" cy="7" r="1"/><circle cx="4" cy="20" r="1"/><path d="M4.7 19.3 19 5"/><path d="m21 3-3 1 2 2Z"/><path d="M9.26 7.68 5 12l2 5"/><path d="m10 14 5 2 3.5-3.5"/><path d="m18 12 1-1 1 1-1 1Z"/></symbol>
+    <symbol id="i-FileArchive" viewBox="0 0 24 24"><path d="M13.659 22H18a2 2 0 0 0 2-2V8a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 14 2H6a2 2 0 0 0-2 2v11.5"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M8 12v-1"/><path d="M8 18v-2"/><path d="M8 7V6"/><circle cx="8" cy="20" r="2"/></symbol>
+    <symbol id="i-Disc3" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M6 12c0-1.7.7-3.2 1.8-4.2"/><circle cx="12" cy="12" r="2"/><path d="M18 12c0 1.7-.7 3.2-1.8 4.2"/></symbol>
+    <symbol id="i-KeyRound" viewBox="0 0 24 24"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z"/><circle cx="16.5" cy="7.5" r=".5" fill="currentColor"/></symbol>
+    <symbol id="i-MessagesSquare" viewBox="0 0 24 24"><path d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/><path d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1"/></symbol>
+    <symbol id="i-Plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
+    <symbol id="i-ArrowUp" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></symbol>
+    <symbol id="i-ArrowLeft" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></symbol>
+    <symbol id="i-ArrowRight" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+    <symbol id="i-Upload" viewBox="0 0 24 24"><path d="M12 3v12"/><path d="m17 8-5-5-5 5"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/></symbol>
+    <symbol id="i-Copy" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol>
+    <symbol id="i-Check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-Minimize2" viewBox="0 0 24 24"><path d="m14 10 7-7"/><path d="M20 10h-6V4"/><path d="m3 21 7-7"/><path d="M4 14h6v6"/></symbol>
+    <symbol id="i-CheckCircle2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-CircleAlert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="12"/><line x1="12" x2="12.01" y1="16" y2="16"/></symbol>
+    <symbol id="i-ClipboardCheck" viewBox="0 0 24 24"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></symbol>
+  </defs></svg>
+  <header id="header">
+    <div class="wrap nav-row">
+      <a href="#overview" class="brand"><img src="assets/novae.png" width="48" height="48" alt="">Novae Linux</a>
+      <nav id="nav" aria-label="Main navigation">
+        <a href="#overview" aria-current="location">Overview</a>
+        <a href="#features">Features</a>
+        <a href="#installation">Installation</a>
+        <a href="#faq">FAQ</a>
+        <a class="small-github" href="https://github.com/Shervin26-null/Novae-Linux">GitHub <svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></a>
+      </nav>
+      <div class="nav-tools">
+        <a class="github" href="https://github.com/Shervin26-null/Novae-Linux"><svg class="icon" aria-hidden="true"><use href="#i-GitHub"/></svg> GitHub <svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></a>
+        <a class="btn small" href="#download"><svg class="icon" aria-hidden="true"><use href="#i-Download"/></svg> Download</a>
+        <button id="menu-button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg class="icon" aria-hidden="true"><use href="#i-Menu"/></svg><svg class="icon" aria-hidden="true"><use href="#i-X"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="overview" aria-labelledby="product-name">
+      <div class="scene" aria-hidden="true">
+        <img class="sky" src="assets/orbit.webp" width="1860" height="845" fetchpriority="high" alt="">
+        <div id="starlight"></div>
+      </div>
+      <div class="wrap hero-inner">
+        <div class="hero-text">
+          <a class="version" href="#download"><span class="beacon"></span><span data-version>v0.1.26</span><i></i><span data-channel>Pre-release</span><svg class="icon" aria-hidden="true"><use href="#i-ChevronRight"/></svg></a>
+          <h1 id="product-name">Novae <span>Linux</span></h1>
+          <p>A rolling Linux distribution with KDE Plasma, a custom kernel, and an offline installer.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#download"><svg class="icon" aria-hidden="true"><use href="#i-Download"/></svg> Download ISO</a>
+            <a class="btn secondary" href="#features"><svg class="icon" aria-hidden="true"><use href="#i-Monitor"/></svg> Explore desktop</a>
+          </div>
+        </div>
+        <div class="hero-floor">
+          <a href="#features" class="scroll-link"><svg class="icon" aria-hidden="true"><use href="#i-Mouse"/></svg> Scroll to explore</a>
+          <button type="button" class="art-link" id="view-art"><svg class="icon" aria-hidden="true"><use href="#i-Scan"/></svg> View wallpaper</button>
+        </div>
+      </div>
+    </section>
+    <div class="spec-band">
+      <dl class="wrap specs">
+        <div><dt><svg class="icon" aria-hidden="true"><use href="#i-PanelsTopLeft"/></svg>KDE Plasma</dt><dd>Desktop environment</dd></div>
+        <div><dt><svg class="icon" aria-hidden="true"><use href="#i-Cpu"/></svg>linux-novae</dt><dd>Custom kernel</dd></div>
+        <div><dt><svg class="icon" aria-hidden="true"><use href="#i-RefreshCw"/></svg>Rolling release</dt><dd>Update model</dd></div>
+        <div><dt><svg class="icon" aria-hidden="true"><use href="#i-HardDriveDownload"/></svg>Calamares</dt><dd>Offline installer</dd></div>
+      </dl>
+    </div>
+
+    <section id="features" class="wrap section tour" aria-labelledby="tour-title">
+      <div class="tour-copy">
+        <div class="kicker"><svg class="icon" aria-hidden="true"><use href="#i-Spark"/></svg> Desktop tour</div>
+        <h2 id="tour-title">Inside Novae<span>.</span></h2>
+        <div class="tour-options" role="group" aria-label="Desktop preview">
+          <button data-view="desktop" aria-pressed="true" aria-controls="screen">
+            <span class="option-title"><svg class="icon" aria-hidden="true"><use href="#i-Monitor"/></svg> KDE Plasma <svg class="icon" aria-hidden="true"><use href="#i-ChevronRight"/></svg></span>
+            <span class="option-description">Start with NovaeDark or switch to NovaeLight. The violet accents carry through from your panel to your windows.</span>
+          </button>
+          <button data-view="terminal" aria-pressed="false" aria-controls="screen">
+            <span class="option-title"><svg class="icon" aria-hidden="true"><use href="#i-SquareTerminal"/></svg> Kitty terminal <svg class="icon" aria-hidden="true"><use href="#i-ChevronRight"/></svg></span>
+            <span class="option-description">Try <code>fastfetch</code> or <code>novae-theme light</code> in this browser demo. Type <code>help</code> for more commands.</span>
+          </button>
+          <button data-view="boot" aria-pressed="false" aria-controls="screen">
+            <span class="option-title"><svg class="icon" aria-hidden="true"><use href="#i-Power"/></svg> Boot menu <svg class="icon" aria-hidden="true"><use href="#i-ChevronRight"/></svg></span>
+            <span class="option-description">Preview the UEFI live menu. GRUB and the Plymouth splash share a night sky from the first moment you boot.</span>
+          </button>
+        </div>
+      </div>
+      <div class="tour-stage">
+        <div id="preview" data-theme="dark" data-mode="desktop">
+          <div class="screen" id="screen" role="group" aria-label="Illustrative Plasma desktop preview">
+            <img class="desk-bg" src="assets/desktop.webp" alt="Novae Linux wallpaper with a violet lake, a tree and a distant moon" loading="lazy" width="1672" height="941">
+            <div class="plasma-panel">
+              <button data-open="desktop" aria-label="Show desktop" title="Show desktop"><img src="assets/favicon.png" alt=""></button>
+              <span class="panel-rule"></span>
+              <button data-open="files" aria-label="Open file manager preview" title="Files"><svg class="icon" aria-hidden="true"><use href="#i-FolderClosed"/></svg></button>
+              <button data-open="terminal" aria-label="Open terminal preview" title="Kitty"><svg class="icon" aria-hidden="true"><use href="#i-SquareTerminal"/></svg></button>
+              <button data-open="settings" aria-label="Open appearance settings preview" title="Appearance"><svg class="icon" aria-hidden="true"><use href="#i-Settings"/></svg></button>
+              <div class="tray" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-ChevronUp"/></svg><svg class="icon" aria-hidden="true"><use href="#i-Volume2"/></svg><svg class="icon" aria-hidden="true"><use href="#i-Wifi"/></svg><svg class="icon" aria-hidden="true"><use href="#i-BatteryFull"/></svg> <time class="clock">12:00</time></div>
+            </div>
+            <div id="window" hidden>
+              <div class="titlebar"><span id="window-title">Home — Dolphin</span><button aria-label="Close preview window" data-open="desktop"><svg class="icon" aria-hidden="true"><use href="#i-X"/></svg></button></div>
+              <div id="files" class="window-body" hidden>
+                <div class="sidebar"><b>Places</b><span>Home</span>Desktop<br>Downloads<br>Trash</div>
+                <div class="filegrid">
+                  <div><svg class="icon" aria-hidden="true"><use href="#i-Folder"/></svg>Desktop</div><div><svg class="icon" aria-hidden="true"><use href="#i-Folder"/></svg>Documents</div><div><svg class="icon" aria-hidden="true"><use href="#i-Folder"/></svg>Downloads</div>
+                  <div><svg class="icon" aria-hidden="true"><use href="#i-Folder"/></svg>Music</div><div><svg class="icon" aria-hidden="true"><use href="#i-Folder"/></svg>Pictures</div><div><svg class="icon" aria-hidden="true"><use href="#i-Folder"/></svg>Videos</div>
+                </div>
+              </div>
+              <div id="settings" class="window-body" hidden>
+                <strong>Global theme</strong>
+                <div><button data-theme-choice="dark" aria-pressed="true"><i></i>NovaeDark</button><button data-theme-choice="light" aria-pressed="false"><i></i>NovaeLight</button></div>
+              </div>
+              <div id="terminal" class="window-body" hidden>
+                <div id="history" role="log" aria-label="Terminal output"></div>
+                <form id="command" autocomplete="off"><label for="prompt">novae@live ~ ❯</label><input id="prompt" autocapitalize="off" spellcheck="false" maxlength="96" aria-label="Terminal demo command" enterkeyhint="send"></form>
+              </div>
+            </div>
+            <img class="boot-screen" src="assets/grub.png" width="1366" height="768" alt="UEFI live GRUB menu preview" loading="lazy" hidden>
+          </div>
+          <div class="screen-tools">
+            <div class="switch" role="group" aria-label="Preview color scheme">
+              <button data-theme-choice="dark" aria-pressed="true"><svg class="icon" aria-hidden="true"><use href="#i-Moon"/></svg> Dark</button>
+              <button data-theme-choice="light" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-Sun"/></svg> Light</button>
+            </div>
+            <span class="boot-label" hidden>UEFI live menu</span>
+            <button type="button" class="expand" id="expand"><svg class="icon" aria-hidden="true"><use href="#i-Maximize2"/></svg> <span>Expand</span></button>
+          </div>
+        </div>
+        <span class="preview-note">Interactive preview · Appearance may vary by build</span>
+        <noscript><p>The preview needs JavaScript. <a href="assets/grub.png">View the boot menu</a></p></noscript>
+      </div>
+    </section>
+
+    <section class="wrap details-grid" aria-label="System details">
+      <article class="feature kernel">
+        <div class="graphic" aria-hidden="true">
+          <svg viewBox="0 0 310 230" fill="none" stroke="currentColor">
+            <path d="M75 5v38l33 33h78l41-41V0M0 78h57l34 34h135l30-30h54M0 160h56l34-34h136l37 37h50M121 22v31l16 16M191 202v-32l-21-21M0 122h310M98 230v-40l43-43M223 230v-40l-43-43M165 0v231M145 0v231M208 0v20l-23 23v128l25 25v40M29 230v-24l48-48h166l43 43v29M45 0v34l56 56h127l43-43V0"/>
+            <g fill="currentColor"><circle cx="75" cy="43" r="3"/><circle cx="56" cy="160" r="3"/><circle cx="256" cy="82" r="3"/><circle cx="286" cy="201" r="3"/><circle cx="98" cy="190" r="3"/></g>
+          </svg>
+          <div class="chip"><img src="assets/novae.png" loading="lazy" alt=""></div>
+        </div>
+        <h3>A kernel of its own</h3>
+        <p>Novae builds its x86-64 kernel from source with Intel and AMD KVM support. The matching headers package supports external modules.</p>
+        <a class="text-link" href="https://github.com/Shervin26-null/Novae-Linux/tree/main/kernel">Kernel source <svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></a>
+      </article>
+      <article class="feature layers">
+        <div class="graphic" aria-hidden="true"><div class="stack"><i></i><i></i><i><svg class="icon" aria-hidden="true"><use href="#i-Layers3"/></svg></i></div></div>
+        <h3>From USB to disk</h3>
+        <p>Boot into Plasma and try your hardware. Calamares installs the desktop from the same image, even with Wi-Fi turned off.</p>
+        <a class="text-link" href="#installation">Installation guide <svg class="icon" aria-hidden="true"><use href="#i-ArrowDown"/></svg></a>
+      </article>
+    </section>
+
+    <section id="download" class="download section" aria-labelledby="download-title">
+      <div class="wrap download-grid">
+        <div>
+          <div class="kicker"><svg class="icon" aria-hidden="true"><use href="#i-Spark"/></svg> Live ISO</div>
+          <h2 id="download-title">Get Novae<span>.</span></h2>
+          <p>Try the live desktop on a 64-bit Intel or AMD PC. For a first look, start in a virtual machine.</p>
+          <a href="https://github.com/Shervin26-null/Novae-Linux/releases" class="text-link">Browse all releases <svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></a>
+        </div>
+        <div class="download-card">
+          <div class="build-info">
+            <img src="assets/novae.png" alt="" width="58" height="58">
+            <div><h3>Novae Linux <span data-version>v0.1.26</span></h3>
+              <p><span data-channel>Pre-release</span> <b>·</b> x86_64 <b>·</b> <span id="build-size">1.76 GB</span></p>
+            </div>
+            <a href="https://github.com/Shervin26-null/Novae-Linux/releases/tag/v0.1.26" id="notes" aria-label="Open release notes on GitHub" title="Release notes"><svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></a>
+          </div>
+          <p id="file-guide">Download the ZIP and extract it to get the bootable ISO.</p>
+          <div id="volumes">
+            <a class="btn primary" href="https://github.com/Shervin26-null/Novae-Linux/releases/download/v0.1.26/Novae-Linux-v0.1.26.zip"><svg class="icon" aria-hidden="true"><use href="#i-Download"/></svg>Download ISO <span>(ZIP)</span></a>
+          </div>
+          <div class="download-tools">
+            <button id="verify" type="button"><svg class="icon" aria-hidden="true"><use href="#i-ShieldCheck"/></svg> Verify download</button>
+            <a id="sums" href="https://github.com/Shervin26-null/Novae-Linux/releases/download/v0.1.26/SHA256SUMS"><svg class="icon" aria-hidden="true"><use href="#i-FileDown"/></svg> SHA256SUMS</a>
+          </div>
+          <noscript><p>Check for new builds on GitHub. Verify the archive using SHA256SUMS.</p></noscript>
+        </div>
+      </div>
+      <p class="wrap" id="release-status" role="status"></p>
+    </section>
+
+    <section class="section wrap guide" id="installation" aria-labelledby="guide-title">
+      <div class="section-heading">
+        <div>
+          <div class="kicker"><svg class="icon" aria-hidden="true"><use href="#i-Spark"/></svg> Installation</div>
+          <h2 id="guide-title">Your first boot<span>.</span></h2>
+        </div>
+        <div class="switch" role="group" aria-label="Installation method">
+          <button data-method="usb" aria-pressed="true"><svg class="icon" aria-hidden="true"><use href="#i-Usb"/></svg> USB drive</button>
+          <button data-method="vm" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-Monitor"/></svg> Virtual machine</button>
+        </div>
+      </div>
+      <ol class="steps">
+        <li><div><svg class="icon" aria-hidden="true"><use href="#i-FileArchive"/></svg></div>
+          <h3>Extract the ISO</h3>
+          <p><a href="#download">Download</a> and check every archive part. Keep all parts together, then open the final <code>.zip</code> with 7-Zip and extract the <code>.iso</code>.</p>
+        </li>
+        <li><div class="usb"><svg class="icon" aria-hidden="true"><use href="#i-Usb"/></svg></div><div class="vm" hidden><svg class="icon" aria-hidden="true"><use href="#i-Disc3"/></svg></div>
+          <h3 class="usb">Prepare your USB</h3>
+          <p class="usb">Write the extracted ISO to a spare USB drive with an image writer such as <a href="https://etcher.balena.io/">Etcher</a>. Check the target carefully. Writing erases the drive.</p>
+          <h3 class="vm" hidden>Create a Linux VM</h3>
+          <p class="vm" hidden>Create an x86-64 Linux guest with a new virtual disk. Attach the extracted ISO to its virtual optical drive.</p>
+        </li>
+        <li><div><svg class="icon" aria-hidden="true"><use href="#i-Power"/></svg></div>
+          <h3>Start the live desktop</h3>
+          <p class="usb">Restart your PC and select the USB drive from the firmware boot menu. Start Novae Linux and check your display, audio and network.</p>
+          <p class="vm" hidden>Boot the guest from its virtual optical drive. Start Novae Linux and wait for the Plasma desktop to load.</p>
+        </li>
+        <li><div><svg class="icon" aria-hidden="true"><use href="#i-HardDriveDownload"/></svg></div>
+          <h3>Install Novae</h3>
+          <p class="usb">Back up your files first. Open <strong>Install Novae Linux</strong>, review the disk changes and create your account. Remove the USB when prompted to reboot.</p>
+          <p class="vm" hidden>Open <strong>Install Novae Linux</strong> and select the new virtual disk. Create your account, finish installation and eject the ISO before rebooting.</p>
+        </li>
+      </ol>
+      <div class="hint"><svg class="icon" aria-hidden="true"><use href="#i-KeyRound"/></svg><span>Live username <code>novae</code> <span class="muted">/</span> Password <code>novae</code> <span class="muted">·</span> Choose a new password during installation.</span></div>
+    </section>
+
+    <section class="section wrap questions" id="faq" aria-labelledby="faq-title">
+      <div>
+        <div class="kicker"><svg class="icon" aria-hidden="true"><use href="#i-Spark"/></svg> FAQ</div>
+        <h2 id="faq-title">Common<br> questions<span>.</span></h2>
+        <a class="text-link" href="https://github.com/Shervin26-null/Novae-Linux/discussions"><svg class="icon" aria-hidden="true"><use href="#i-MessagesSquare"/></svg> Ask the community <svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></a>
+      </div>
+      <div class="answers">
+        <details><summary>What is Novae Linux? <svg class="icon" aria-hidden="true"><use href="#i-Plus"/></svg></summary>
+          <p>Novae is a rolling Linux distribution for x86-64 PCs. It combines KDE Plasma, the linux-novae kernel, a live desktop and a graphical installer. It uses Arch Linux packages and pacman, alongside Novae’s own packages.</p>
+        </details>
+        <details><summary>Can I try it without installing? <svg class="icon" aria-hidden="true"><use href="#i-Plus"/></svg></summary>
+          <p>Yes. Start the live session from a bootable USB or virtual machine. You can try Plasma before opening the installer. Changes in the live session are temporary. Avoid writing to mounted disks if you want to leave them untouched.</p>
+        </details>
+        <details><summary>Why is the ISO inside a ZIP? <svg class="icon" aria-hidden="true"><use href="#i-Plus"/></svg></summary>
+          <p>Novae publishes compressed images on GitHub Releases. Larger builds span multiple files. Download every numbered part and the final ZIP for the same version. Open the ZIP with 7-Zip, then use the extracted ISO to boot.</p>
+        </details>
+        <details><summary>How do I verify my download? <svg class="icon" aria-hidden="true"><use href="#i-Plus"/></svg></summary>
+          <p><span class="with-js"><button class="inline" id="faq-check">Verify in your browser</button> before extraction. </span> On Linux, save <code>SHA256SUMS</code> in the same folder and run <code>sha256sum -c SHA256SUMS</code>. If a file fails the check, download it again before continuing.</p>
+        </details>
+        <details><summary>Do I need internet during installation? <svg class="icon" aria-hidden="true"><use href="#i-Plus"/></svg></summary>
+          <p>No. Calamares installs from the read-only system image included on the boot media. Leave the USB connected or the ISO mounted until installation finishes. Go online for updates and additional packages.</p>
+        </details>
+        <details><summary>What does rolling release mean? <svg class="icon" aria-hidden="true"><use href="#i-Plus"/></svg></summary>
+          <p>System packages receive updates over time. You can update installed packages with <code>sudo pacman -Syu</code>. The custom kernel and other Novae packages ship with the image. Check the <a href="https://github.com/Shervin26-null/Novae-Linux/releases">release notes</a> for project-specific updates.</p>
+        </details>
+        <details><summary>Is Novae ready for my main computer? <svg class="icon" aria-hidden="true"><use href="#i-Plus"/></svg></summary>
+          <p>Novae is in development. Start in a virtual machine or on spare hardware, keep backups and check the release notes for your build. You can report an issue on <a href="https://github.com/Shervin26-null/Novae-Linux/issues">GitHub</a>.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="footer-top">
+        <div><a href="#overview" class="brand"><img src="assets/novae.png" alt="" width="48" height="48">Novae Linux</a><p>Dream. Build. Explore.</p></div>
+        <div class="footer-links">
+          <a href="#features">Features</a><a href="#download">Download</a><a href="#installation">Installation</a><a href="#faq">FAQ</a>
+        </div>
+        <div class="footer-links">
+          <a href="https://github.com/Shervin26-null/Novae-Linux">Source code <svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></a>
+          <a href="https://github.com/Shervin26-null/Novae-Linux/releases">Releases <svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></a>
+          <a href="https://github.com/Shervin26-null/Novae-Linux/issues">Report a bug <svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></a>
+          <a href="https://github.com/Shervin26-null/Novae-Linux/discussions">Discussions <svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></a>
+        </div>
+        <a href="#overview" class="to-top" aria-label="Back to top"><svg class="icon" aria-hidden="true"><use href="#i-ArrowUp"/></svg></a>
+      </div>
+      <div class="footer-bottom"><span>© <span id="year">2026</span> Novae Linux</span><a href="https://github.com/Shervin26-null/Novae-Website">Website source <svg class="icon" aria-hidden="true"><use href="#i-GitHub"/></svg></a></div>
+    </div>
+  </footer>
+
+  <dialog id="art" aria-labelledby="art-name">
+    <div class="art-bar"><h2 id="art-name" aria-live="polite">Orbit <span>· Novae artwork</span></h2><button class="close" aria-label="Close wallpaper" data-close><svg class="icon" aria-hidden="true"><use href="#i-X"/></svg></button></div>
+    <img id="wallpaper" src="assets/orbit.webp" alt="A luminous ringed planet above a violet mountain lake">
+    <div class="art-bar">
+      <div class="art-controls"><button id="prev" aria-label="Previous wallpaper"><svg class="icon" aria-hidden="true"><use href="#i-ArrowLeft"/></svg></button><span id="art-count">01 / 02</span><button id="next" aria-label="Next wallpaper"><svg class="icon" aria-hidden="true"><use href="#i-ArrowRight"/></svg></button></div>
+      <a id="save-art" href="assets/orbit.png" class="btn small" download="Novae-Orbit.png"><svg class="icon" aria-hidden="true"><use href="#i-Download"/></svg> Save wallpaper</a>
+    </div>
+  </dialog>
+  <dialog id="expanded" aria-label="Desktop tour">
+    <div class="expanded-row"><div class="switch" role="group" aria-label="Preview selection"><button data-view="desktop" aria-pressed="true">Plasma</button><button data-view="terminal" aria-pressed="false">Kitty</button><button data-view="boot" aria-pressed="false">GRUB</button></div><button class="close" data-close aria-label="Close desktop tour"><svg class="icon" aria-hidden="true"><use href="#i-X"/></svg></button></div>
+  </dialog>
+  <dialog id="checker" aria-labelledby="verify-title">
+    <div class="modal-head"><h2 id="verify-title">Verify download</h2><button class="close" aria-label="Close verification" data-close><svg class="icon" aria-hidden="true"><use href="#i-X"/></svg></button></div>
+    <p id="verify-copy">Select the downloaded archive before extracting it. Your browser checks the SHA-256 digest locally. Files stay on this device.</p>
+    <div id="verify-ui">
+      <input type="file" id="file-picker" hidden multiple>
+      <button id="drop" type="button"><svg class="icon" aria-hidden="true"><use href="#i-Upload"/></svg> <strong>Choose files or drop them here</strong><span>Novae Linux <span data-version>v0.1.26</span></span></button>
+      <progress id="progress" aria-label="File verification progress" max="1" value="0" hidden></progress>
+      <div id="result" role="status" aria-atomic="true"></div>
+      <button id="cancel" class="text-link" hidden>Stop verification</button>
+    </div>
+    <details class="digests"><summary>Expected checksums <svg class="icon" aria-hidden="true"><use href="#i-Plus"/></svg></summary><div id="hash-list"></div></details>
+    <div class="cli">
+      <p>On Linux, save <a href="https://github.com/Shervin26-null/Novae-Linux/releases/download/v0.1.26/SHA256SUMS" id="manifest-link">SHA256SUMS</a> in the same folder and run</p>
+      <button class="copy" type="button" data-copy="sha256sum -c SHA256SUMS"><code>sha256sum -c SHA256SUMS</code><svg class="icon" aria-hidden="true"><use href="#i-Copy"/></svg></button>
+    </div>
+  </dialog>
+</body>
+</html>

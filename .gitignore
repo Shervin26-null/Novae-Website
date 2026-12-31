@@ -1,0 +1,8 @@
+.DS_Store
+Thumbs.db
+node_modules/
+*.iso
+*.z[0-9][0-9]
+Novae-Linux-*.zip
+Novae-Website*.zip
+Novae-Website-Preview.html
