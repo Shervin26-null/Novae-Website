@@ -81,3 +81,5 @@ The gallery contains original PNGs from sessions running on virtual displays wit
 | GNOME | [5690c0e](https://github.com/Shervin26-null/Novae-Linux/actions/runs/53176580419) | `desktop-gnome/desktop.png` |
 | COSMIC | [5690c0e](https://github.com/Shervin26-null/Novae-Linux/actions/runs/53176580419) | `desktop-cosmic/desktop.png` |
 | Sway | [5690c0e](https://github.com/Shervin26-null/Novae-Linux/actions/runs/53176580419) | `desktop-sway/launcher.png` |
+| Xfce | [c3b2564](https://github.com/Shervin26-null/Novae-Linux/actions/runs/53177406759) | `desktop-xfce/desktop.png` |
+| Openbox | [c3b2564](https://github.com/Shervin26-null/Novae-Linux/actions/runs/53177406759) | `desktop-openbox/desktop.png` |
