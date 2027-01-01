@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" font-family="DejaVu Sans,sans-serif">
+<title>Openbox layout</title>
+<rect x="130" y="73" width="276" height="330" rx="5" fill="#171721" opacity="1"/>
+<text x="151" y="104" font-size="18" fill="#c4a4ff" font-weight="700">Novae Linux</text>
+<rect x="138" y="116" width="260" height="29" rx="5" fill="#7142d5" opacity="1"/>
+<text x="151" y="136" font-size="15" fill="#f6f1ff" font-weight="500">Applications      Super+Space</text>
+<text x="151" y="166" font-size="15" fill="#f6f1ff" font-weight="500">Terminal</text>
+<text x="151" y="196" font-size="15" fill="#f6f1ff" font-weight="500">Files</text>
+<text x="151" y="226" font-size="15" fill="#f6f1ff" font-weight="500">Volume</text>
+<text x="151" y="256" font-size="15" fill="#f6f1ff" font-weight="500">Welcome</text>
+<text x="151" y="286" font-size="15" fill="#f6f1ff" font-weight="500">Flamewall Manager</text>
+<text x="151" y="316" font-size="15" fill="#f6f1ff" font-weight="500">NovaeDark</text>
+<text x="151" y="346" font-size="15" fill="#f6f1ff" font-weight="500">NovaeLight</text>
+<text x="151" y="376" font-size="15" fill="#f6f1ff" font-weight="500">Lock</text>
+<rect x="20" y="484" width="920" height="43" rx="12" fill="#171721" opacity="1"/>
+<text x="38" y="511" font-size="15" fill="#c4a4ff" font-weight="700">✦  NOVAE</text>
+<rect x="147" y="490" width="30" height="30" rx="8" fill="#42bdb9" opacity="1"/>
+<text x="153" y="511" font-size="16" fill="white" font-weight="700">›_</text>
+<rect x="189" y="490" width="30" height="30" rx="8" fill="#629cf2" opacity="1"/>
+<text x="195" y="511" font-size="16" fill="white" font-weight="700">▰</text>
+<text x="764" y="511" font-size="15" fill="#f6f1ff" font-weight="500">Wi-Fi     Fri 01  10:28</text>
+</svg>

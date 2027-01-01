@@ -237,3 +237,13 @@
     all('.steps .vm, .steps .usb').forEach(el => { el.hidden = !el.classList.contains(method); });
   }));
 })();
+
+const sessionDialog = document.getElementById('session-dialog');
+for (const button of document.querySelectorAll('button.session-image')) {
+  button.addEventListener('click', () => {
+    sessionDialog.querySelector('h3').textContent = button.closest('article').querySelector('h3').textContent;
+    const images = Array.from(button.querySelectorAll('img'), img => img.cloneNode());
+    sessionDialog.querySelector('.session-image').replaceChildren(...images);
+    sessionDialog.showModal();
+  });
+}

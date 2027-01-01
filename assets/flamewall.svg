@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="shield" x2="0.8" y2="1">
+      <stop stop-color="#b99bff"/><stop offset="1" stop-color="#6030c2"/>
+    </linearGradient>
+  </defs>
+  <path d="M64 5 113 23V57Q113 98 64 123Q15 98 15 57V23Z" fill="url(#shield)"/>
+  <path d="M64 17 102 31V57Q102 91 64 110Q26 91 26 57V31Z" fill="#24183d"/>
+  <path d="M65 31C69 50 42 54 42 74C42 102 87 101 87 73C87 63 82 56 77 51C78 60 74 64 70 65C77 50 72 38 65 31Z" fill="#c6a9ff"/>
+  <path d="M62 65C64 76 54 77 54 86C54 99 75 98 75 86C75 77 67 72 62 65Z" fill="#fff5ec"/>
+</svg>

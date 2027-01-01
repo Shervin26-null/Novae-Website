@@ -216,24 +216,66 @@
         <p class="section-intro">The live USB boots into KDE Plasma. In Calamares, choose the desktop you want on your installed system. Alternative desktops are downloaded during installation instead of being bundled into every ISO.</p></div>
       </div>
       <div class="desktop-grid">
-        <article class="desktop-card"><span class="desktop-index">01</span><h3>KDE Plasma</h3><p>The featured live desktop and a full installation choice, with Novae's Plasma styling.</p><span class="desktop-tag">Live ISO default</span></article>
-        <article class="desktop-card"><span class="desktop-index">02</span><h3>GNOME</h3><p>A focused GNOME experience with Novae GTK styling, wallpapers and dark/light appearance.</p></article>
-        <article class="desktop-card"><span class="desktop-index">03</span><h3>COSMIC</h3><p>A customizable COSMIC desktop with Novae colors, wallpapers and appearance configuration.</p></article>
-        <article class="desktop-card"><span class="desktop-index">04</span><h3>Xfce</h3><p>A lightweight, traditional desktop with Novae visual styling and wallpapers.</p></article>
-        <article class="desktop-card"><span class="desktop-index">05</span><h3>Openbox</h3><p>A minimal window-manager setup with Novae configuration and a practical desktop session.</p></article>
-        <article class="desktop-card"><span class="desktop-index">06</span><h3>Sway</h3><p>A keyboard-driven Wayland session with Novae configuration, colors and wallpapers.</p></article>
+        <article class="desktop-card">
+          <button type="button" class="session-image" aria-label="Enlarge KDE Plasma preview">
+            <img loading="lazy" src="assets/desktop.webp" alt="" width="960" height="540">
+            <img loading="lazy" src="assets/desktops/plasma.svg" alt="KDE Plasma illustration with bottom panel and Dolphin file manager" width="960" height="540">
+          </button>
+          <span class="desktop-index">01</span><h3>KDE Plasma</h3><p>Explore Plasma’s floating panel, application launcher and Novae window decorations.</p><span class="desktop-tag">Live ISO default</span>
+        </article>
+        <article class="desktop-card">
+          <button type="button" class="session-image" aria-label="Enlarge GNOME preview">
+            <img loading="lazy" src="assets/desktop.webp" alt="" width="960" height="540">
+            <img loading="lazy" src="assets/desktops/gnome.svg" alt="GNOME illustration with top bar, centered Files window and overview dock" width="960" height="540">
+          </button>
+          <span class="desktop-index">02</span><h3>GNOME</h3><p>Switch workspaces in Activities and browse files with a compact header bar.</p>
+        </article>
+        <article class="desktop-card">
+          <button type="button" class="session-image" aria-label="Enlarge COSMIC preview">
+            <img loading="lazy" src="assets/desktops/light.webp" alt="" width="960" height="540">
+            <img loading="lazy" src="assets/desktops/cosmic.svg" alt="COSMIC illustration with workspaces panel, files and bottom dock" width="960" height="540">
+          </button>
+          <span class="desktop-index">03</span><h3>COSMIC</h3><p>Choose native NovaeDark or NovaeLight palettes with a matching wallpaper for each mode.</p>
+        </article>
+        <article class="desktop-card">
+          <button type="button" class="session-image" aria-label="Enlarge Xfce preview">
+            <img loading="lazy" src="assets/desktops/light.webp" alt="" width="960" height="540">
+            <img loading="lazy" src="assets/desktops/xfce.svg" alt="Xfce illustration with applications menu, desktop icons and Thunar" width="960" height="540">
+          </button>
+          <span class="desktop-index">04</span><h3>Xfce</h3><p>Use Xfwm4, Thunar and a classic panel with a dedicated notification area.</p>
+        </article>
+        <article class="desktop-card">
+          <button type="button" class="session-image" aria-label="Enlarge Openbox preview">
+            <img loading="lazy" src="assets/desktop.webp" alt="" width="960" height="540">
+            <img loading="lazy" src="assets/desktops/openbox.svg" alt="Openbox illustration with Tint2 panel and the Novae desktop menu" width="960" height="540">
+          </button>
+          <span class="desktop-index">05</span><h3>Openbox</h3><p>Right-click for shortcuts, press Super + Space for Rofi and keep notifications in Dunst.</p>
+        </article>
+        <article class="desktop-card">
+          <button type="button" class="session-image" aria-label="Enlarge Sway preview">
+            <img loading="lazy" src="assets/desktop.webp" alt="" width="960" height="540">
+            <img loading="lazy" src="assets/desktops/sway.svg" alt="Sway illustration with Waybar, terminal and tiled files window" width="960" height="540">
+          </button>
+          <span class="desktop-index">06</span><h3>Sway</h3><p>Tile windows by keyboard with Waybar, Wofi and Mako. Press Super + Enter for Kitty.</p>
+        </article>
       </div>
-      <div class="desktop-footnote"><strong>One login experience.</strong> SDDM remains Novae's display manager. Choose NovaeDark or NovaeLight where supported, with matching wallpapers and desktop-specific configuration.</div>
+      <dialog id="session-dialog" aria-labelledby="session-name">
+        <form method="dialog"><button class="session-close" aria-label="Close preview">×</button></form>
+        <h3 id="session-name"></h3><div class="session-image"></div>
+        <p>Illustrated layout using the Novae wallpaper. Panel positions and installed apps can vary.</p>
+      </dialog>
+      <div class="desktop-footnote"><strong>One login experience.</strong> SDDM remains Novae's display manager. NovaeDark is the default. Choose NovaeLight for lighter surfaces. These illustrations show the six layouts.</div>
     </section>
 
     <section class="wrap section app-suite" id="novae-apps" aria-labelledby="apps-title">
-      <div class="section-heading"><div><div class="kicker"><svg class="icon" aria-hidden="true"><use href="#i-Spark"/></svg> Made for Novae</div><h2 id="apps-title">The tools that make it <span>yours.</span></h2><p class="section-intro">Novae's own utilities are designed to work across the supported desktop sessions, rather than assuming KDE Plasma is running.</p></div></div>
+      <div class="section-heading"><div><div class="kicker"><svg class="icon" aria-hidden="true"><use href="#i-Spark"/></svg> Made for Novae</div><h2 id="apps-title">The tools that make it <span>yours.</span></h2><p class="section-intro">Manage hardware, tools and network rules from any of the six desktop sessions.</p></div></div>
       <div class="app-grid">
         <article class="app-card"><div class="app-symbol">N</div><div><h3>Novae Welcome</h3><p>Your first-stop hub for getting started, useful system information and update guidance.</p></div></article>
         <article class="app-card"><div class="app-symbol"><svg class="icon" aria-hidden="true"><use href="#i-Cpu"/></svg></div><div><h3>Novae Drivers</h3><p>A Novae utility for discovering and managing hardware driver support.</p></div></article>
         <article class="app-card"><div class="app-symbol"><svg class="icon" aria-hidden="true"><use href="#i-SquareTerminal"/></svg></div><div><h3>Novae DevTools</h3><p>Developer-focused tools and workflows, with Novae styling across desktop environments.</p></div></article>
+        <article class="app-card"><div class="app-symbol"><img src="assets/flamewall.svg" width="34" height="34" alt=""></div><div><h3>Flamewall Manager</h3><p>Review incoming and outgoing firewall rules in a native Qt app, or use the UFW-based Flamewall CLI.</p></div></article>
       </div>
-      <p class="apps-note">These are Novae applications; desktop integration and appearance adapt to the selected session.</p>
+      <p class="apps-note">These apps follow the selected desktop. Availability depends on the release you download.</p>
     </section>
 
     <section id="download" class="download section" aria-labelledby="download-title">
@@ -310,7 +352,7 @@
       </div>
       <div class="answers">
         <details><summary>What is Novae Linux? <svg class="icon" aria-hidden="true"><use href="#i-Plus"/></svg></summary>
-          <p>Novae is a rolling Linux distribution for x86-64 PCs. The live ISO starts in KDE Plasma; the installer also offers GNOME, COSMIC, Xfce, Openbox and Sway as download-on-install choices. Novae branding, wallpapers and dark/light appearance bring a consistent identity across desktops. SDDM remains the greeter. Novae utilities include Welcome, Drivers and DevTools. Novae uses Arch Linux packages and pacman alongside its own packages.</p>
+          <p>Novae is a rolling Linux distribution for x86-64 PCs. The live ISO starts in KDE Plasma; the installer also offers GNOME, COSMIC, Xfce, Openbox and Sway as download-on-install choices. Novae branding, wallpapers and dark/light appearance bring a consistent identity across desktops. SDDM remains the greeter. Novae utilities include Welcome, Drivers, DevTools and Flamewall Manager. Novae uses Arch Linux packages and pacman alongside its own packages.</p>
         </details>
         <details><summary>Can I try it without installing? <svg class="icon" aria-hidden="true"><use href="#i-Plus"/></svg></summary>
           <p>Yes. Start the live session from a bootable USB or virtual machine. You can try Plasma before opening the installer. Changes in the live session are temporary. Avoid writing to mounted disks if you want to leave them untouched.</p>
@@ -322,7 +364,7 @@
           <p><span class="with-js"><button class="inline" id="faq-check">Verify in your browser</button> before extraction. </span> On Linux, save <code>SHA256SUMS</code> in the same folder and run <code>sha256sum -c SHA256SUMS</code>. If a file fails the check, download it again before continuing.</p>
         </details>
         <details><summary>Do I need internet during installation? <svg class="icon" aria-hidden="true"><use href="#i-Plus"/></svg></summary>
-          <p>KDE is included in the live image. If you choose GNOME, COSMIC, Xfce, Openbox or Sway, the installer downloads that desktop and its packages, so an internet connection is required. Keep the USB connected or the ISO mounted until installation finishes.</p>
+          <p>Connect to the internet before starting Calamares. The installer reuses the live KDE packages when you choose Plasma, downloads other desktops on demand and checks for updates for every profile. Keep the USB connected or the ISO mounted until installation finishes.</p>
         </details>
         <details><summary>What does rolling release mean? <svg class="icon" aria-hidden="true"><use href="#i-Plus"/></svg></summary>
           <p>System packages receive updates over time. You can update installed packages with <code>sudo pacman -Syu</code>. The custom kernel and other Novae packages ship with the image. Check the <a href="https://github.com/Shervin26-null/Novae-Linux/releases">release notes</a> for project-specific updates.</p>

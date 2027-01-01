@@ -556,3 +556,14 @@ progress { width: 100%; height: 10px; margin-top: 14px; accent-color: var(--purp
 .apps-note { color: var(--muted); margin-top: 18px; font-size: 14px; }
 @media (max-width: 875px) { .desktop-grid, .app-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
 @media (max-width: 560px) { .desktop-grid, .app-grid { grid-template-columns: 1fr; } .desktop-card { min-height: 0; } }
+
+/* Session previews share the wallpaper assets between cards and the full view. */
+.session-image { position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 12px; padding: 0; border: 0; background: #171721; }
+.session-image img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+button.session-image { cursor: zoom-in; margin: 0 0 20px; }
+button.session-image:hover, button.session-image:focus-visible { outline: 2px solid #bb99ff; outline-offset: 3px; }
+.desktop-card h3 { display: inline-block; margin: 0 0 0 10px; }
+#session-dialog h3 { font-size: 24px; margin-bottom: 16px; }
+#session-dialog p { margin-top: 16px; color: var(--muted); }
+.session-close { float: right; background: transparent; padding: 0 10px; color: #eee; font-size: 28px; border: none; cursor: pointer; }
+@media (min-width: 876px) { .app-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
