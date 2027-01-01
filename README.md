@@ -20,7 +20,7 @@ If the account, site path or host changes, adjust the canonical and social links
 ## What visitors can do
 
 - Explore the KDE Plasma live desktop preview and switch between NovaeDark and NovaeLight. Try the file manager, settings, terminal and GRUB views. The browser demo uses a small command list and never runs shell commands on the visitor’s computer.
-- Enlarge the illustrated previews for the six desktop choices: KDE Plasma, GNOME, COSMIC, Xfce, Openbox and Sway. KDE Plasma is the live ISO default; alternative desktop packages are downloaded during installation.
+- Compare KDE Plasma, GNOME, COSMIC, Xfce, Openbox and Sway. Open a screenshot and use the arrow keys to browse. The full resolution link opens the original PNG.
 - Discover Novae Welcome, Novae Drivers, Novae DevTools and Flamewall Manager, plus Novae theming, wallpapers and SDDM integration.
 - View both wallpapers with the arrow keys, gallery buttons or a horizontal swipe. The **Save wallpaper** button uses the full-size file.
 - Download one ZIP or all pieces of a split archive. The guide covers extraction, USB imaging, virtual disks, live credentials and network requirements.
@@ -71,3 +71,13 @@ Before publishing changes, check the menu on a phone, the light and dark preview
 The Novae logo, original desktop wallpaper and GRUB preview come from the [Novae Linux distribution](https://github.com/Shervin26-null/Novae-Linux). The Orbit landscape was created for this site. The desktop tour is illustrative and its sample kernel version can differ from a downloaded build.
 
 Local fonts include Manrope, DM Sans and DM Mono. Interface icons use Lucide, with the GitHub mark for links to GitHub. The checksum bundle uses the SHA-256 parts of hash.js 1.1.7, inherits and minimalistic-assert. It includes a 64-bit bit count for large files and an aligned typed-array input path. See [assets/licenses](assets/licenses/) for the accompanying notices.
+
+## Desktop screenshots
+
+The gallery contains original PNGs from sessions running on virtual displays with Novae settings. The separate browser demo is interactive. The gallery records desktop software running in isolated containers and does not establish a successful ISO installation.
+
+| Desktop | Capture run | Artifact file |
+| --- | --- | --- |
+| GNOME | [5690c0e](https://github.com/Shervin26-null/Novae-Linux/actions/runs/53176580419) | `desktop-gnome/desktop.png` |
+| COSMIC | [5690c0e](https://github.com/Shervin26-null/Novae-Linux/actions/runs/53176580419) | `desktop-cosmic/desktop.png` |
+| Sway | [5690c0e](https://github.com/Shervin26-null/Novae-Linux/actions/runs/53176580419) | `desktop-sway/launcher.png` |

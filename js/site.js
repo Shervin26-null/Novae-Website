@@ -238,12 +238,30 @@
   }));
 })();
 
-const sessionDialog = document.getElementById('session-dialog');
-for (const button of document.querySelectorAll('button.session-image')) {
-  button.addEventListener('click', () => {
-    sessionDialog.querySelector('h3').textContent = button.closest('article').querySelector('h3').textContent;
-    const images = Array.from(button.querySelectorAll('img'), img => img.cloneNode());
-    sessionDialog.querySelector('.session-image').replaceChildren(...images);
-    sessionDialog.showModal();
+// Keep each screenshot intact in the card, lightbox and original PNG link.
+(() => {
+  const dialog = document.getElementById('session-dialog');
+  const cards = Array.from(document.querySelectorAll('button.session-image'));
+  let current = 0;
+  function show(index) {
+    current = (index + cards.length) % cards.length;
+    const card = cards[current];
+    const image = card.querySelector('img').cloneNode();
+    image.loading = 'eager';
+    dialog.querySelector('h3').textContent = card.closest('article').querySelector('h3').textContent;
+    dialog.querySelector('.session-image').replaceChildren(image);
+    dialog.querySelector('.session-original').href = image.src;
+  }
+  cards.forEach((card, index) => card.addEventListener('click', () => {
+    show(index);
+    dialog.showModal();
+  }));
+  dialog.querySelector('.session-prev').addEventListener('click', () => show(current - 1));
+  dialog.querySelector('.session-next').addEventListener('click', () => show(current + 1));
+  dialog.addEventListener('keydown', event => {
+    if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+      event.preventDefault();
+      show(current + (event.key === 'ArrowLeft' ? -1 : 1));
+    }
   });
-}
+})();
